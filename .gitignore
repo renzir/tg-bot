@@ -1,0 +1,31 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ===== Credenciales y secretos — NUNCA subir =====
+*token*
+*secret*
+*.key
+*.pem
+.env
+.env.*
+
+# ===== Datos runtime (sesiones, memoria, log, modelo elegido) =====
+*.log
+sessions/
+memory.json
+tasks.json
+model
+bot.log
+photos/
+
+# ===== Editor / SO =====
+.vscode/
+.idea/
+.DS_Store
+*.swp
